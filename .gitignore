@@ -1,0 +1,4 @@
+.env
+data/
+__pycache__/
+debate-ui/node_modules/
